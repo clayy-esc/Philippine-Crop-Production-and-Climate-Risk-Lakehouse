@@ -1,1 +1,1 @@
-# Makes `configs` folder a Python package.
+# Makes `configs` a Python package.
