@@ -36,7 +36,7 @@ SILVER_CROP_VS_CLIMATE_TABLE = f'{CATALOG}.silver.crop_vs_climate'
 GOLD_CROP_TABLE = f'{CATALOG}.gold.crop'
 GOLD_DIM_PROVINCE_TABLE = f'{CATALOG}.gold.dim_province'
 GOLD_DIM_CROP_TABLE = f'{CATALOG}.gold.dim_crop'
-GOLD_FEATURES_TABLE = f'{CATALOG}.gold.ml_features'
+GOLD_ML_FEATURES_TABLE = f'{CATALOG}.gold.ml_features'
 
 # One crop row = one province + crop + year + quarter. One climate row = one province + year + quarter.
 CROP_KEY_COLS = ['province', 'crop', 'year', 'quarter']
